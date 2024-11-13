@@ -1,0 +1,105 @@
+{
+  "menu_labels": {
+    "home": {
+      "en": "Home",
+      "es": "Inicio",
+      "pt": "Início",
+      "ar": "الرئيسية",
+      "fa": "خانه",
+      "zh": "主页",
+      "ja": "ホーム",
+      "ru": "Главная",
+      "eo": "Hejmo"
+    },
+    "write_article": {
+      "en": "Write Article",
+      "es": "Escribir Artículo",
+      "pt": "Escrever Artigo",
+      "ar": "كتابة مقال",
+      "fa": "نوشتن مقاله",
+      "zh": "写文章",
+      "ja": "記事を書く",
+      "ru": "Написать статью",
+      "eo": "Verki Artikolon"
+    },
+    "login": {
+      "en": "Login",
+      "es": "Iniciar Sesión",
+      "pt": "Entrar",
+      "ar": "تسجيل الدخول",
+      "fa": "ورود",
+      "zh": "登录",
+      "ja": "ログイン",
+      "ru": "Войти",
+      "eo": "Ensaluti"
+    },
+    "logout": {
+      "en": "Logout",
+      "es": "Cerrar Sesión",
+      "pt": "Sair",
+      "ar": "تسجيل الخروج",
+      "fa": "خروج",
+      "zh": "登出",
+      "ja": "ログアウト",
+      "ru": "Выйти",
+      "eo": "Elsaluti"
+    }
+  },
+  "labels": {
+    "write_article": {
+      "en": "Write a New Article",
+      "es": "Escribir un Nuevo Artículo",
+      "pt": "Escrever um Novo Artigo",
+      "ar": "كتابة مقال جديد",
+      "fa": "نوشتن مقاله جدید",
+      "zh": "写一篇新文章",
+      "ja": "新しい記事を書く",
+      "ru": "Написать новую статью",
+      "eo": "Verki Novan Artikolon"
+    },
+    "titles": {
+      "en": "Titles",
+      "es": "Títulos",
+      "pt": "Títulos",
+      "ar": "العناوين",
+      "fa": "عناوین",
+      "zh": "标题",
+      "ja": "タイトル",
+      "ru": "Заголовки",
+      "eo": "Titoloj"
+    },
+    "content": {
+      "en": "Content",
+      "es": "Contenido",
+      "pt": "Conteúdo",
+      "ar": "المحتوى",
+      "fa": "محتوا",
+      "zh": "内容",
+      "ja": "コンテンツ",
+      "ru": "Содержание",
+      "eo": "Enhavo"
+    },
+    "publish": {
+      "en": "Publish",
+      "es": "Publicar",
+      "pt": "Publicar",
+      "ar": "نشر",
+      "fa": "انتشار",
+      "zh": "发布",
+      "ja": "公開する",
+      "ru": "Опубликовать",
+      "eo": "Publikigi"
+    }
+  },
+  "language_names": {
+    "en": "English",
+    "es": "Spanish",
+    "pt": "Portuguese",
+    "ar": "Arabic",
+    "fa": "Persian",
+    "zh": "Chinese",
+    "ja": "Japanese",
+    "ru": "Russian",
+    "eo": "Esperanto"
+  }
+}
