@@ -125,7 +125,7 @@ $flags = [
 
             <!-- Edit Button if Logged In -->
             <?php if (isset($_SESSION['username'])): ?>
-                <a href="/edit.php?slug=<?php echo urlencode($slug); ?>" class="btn btn-warning mb-3">Edit Article</a>
+                <a href="https://asbestosstar.egoism.jp/blogtesting/edit.php?slug=<?php echo urlencode($slug); ?>" class="btn btn-warning mb-3">Edit Article</a>
             <?php endif; ?>
 
             <div>
@@ -135,3 +135,4 @@ $flags = [
     </div>
 </body>
 </html>
+
